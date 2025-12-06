@@ -1,0 +1,4907 @@
+[
+  {
+    "frame": 0,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.95,
+        "bbox": [
+          78,
+          0,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 1,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          83,
+          90,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 2,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          87,
+          94,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 3,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          86,
+          95,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 4,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          84,
+          91,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 5,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          89,
+          94,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 6,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          87,
+          94,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 7,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          96,
+          98,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 8,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          99,
+          95,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 9,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          88,
+          94,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 10,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          95,
+          100,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 11,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          87,
+          97,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 12,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          87,
+          91,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 13,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          87,
+          93,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 14,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          87,
+          83,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 15,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          88,
+          98,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 16,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          93,
+          101,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 17,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          89,
+          100,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 18,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          90,
+          93,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 19,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          88,
+          96,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 20,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          93,
+          102,
+          638,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 21,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          87,
+          100,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 22,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          87,
+          96,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 23,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          88,
+          95,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 24,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          92,
+          96,
+          636,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 25,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          95,
+          91,
+          635,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 26,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          96,
+          94,
+          633,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 27,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          96,
+          94,
+          630,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 28,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          92,
+          92,
+          622,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 29,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          87,
+          95,
+          619,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 30,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          87,
+          98,
+          617,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 31,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          87,
+          99,
+          618,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 32,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          87,
+          94,
+          622,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 33,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          87,
+          91,
+          624,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 34,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          86,
+          102,
+          625,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 35,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          85,
+          101,
+          628,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 36,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          84,
+          95,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 37,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          84,
+          92,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 38,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          86,
+          92,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 39,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          86,
+          99,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 40,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          87,
+          96,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 41,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          87,
+          93,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 42,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          88,
+          94,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "carrot",
+        "confianza": 0.26,
+        "bbox": [
+          144,
+          0,
+          330,
+          80
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 43,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          88,
+          97,
+          635,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 44,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          86,
+          98,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 45,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          83,
+          97,
+          634,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 46,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          82,
+          98,
+          632,
+          479
+        ]
+      },
+      {
+        "clase": "carrot",
+        "confianza": 0.32,
+        "bbox": [
+          145,
+          0,
+          332,
+          79
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 47,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          86,
+          95,
+          625,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 48,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          83,
+          96,
+          627,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 49,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          83,
+          99,
+          634,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 50,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          83,
+          97,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 51,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          85,
+          98,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 52,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          87,
+          102,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 53,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          89,
+          103,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.27,
+        "bbox": [
+          50,
+          1,
+          588,
+          205
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 54,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          88,
+          101,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 55,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          101,
+          101,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 56,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          104,
+          99,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 57,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          105,
+          79,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 58,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          93,
+          97,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 59,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          91,
+          94,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 60,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          93,
+          10,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 61,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          88,
+          22,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 62,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          87,
+          15,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 63,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.89,
+        "bbox": [
+          86,
+          18,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 64,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          87,
+          52,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 65,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          86,
+          73,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 66,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          88,
+          84,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 67,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          88,
+          86,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 68,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.89,
+        "bbox": [
+          91,
+          66,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 69,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          87,
+          81,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 70,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          88,
+          81,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 71,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          87,
+          79,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "person",
+        "confianza": 0.28,
+        "bbox": [
+          393,
+          0,
+          640,
+          263
+        ]
+      },
+      {
+        "clase": "wine glass",
+        "confianza": 0.25,
+        "bbox": [
+          376,
+          126,
+          447,
+          236
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 72,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          93,
+          42,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 73,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          94,
+          35,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 74,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          94,
+          8,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 75,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          96,
+          22,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 76,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          95,
+          55,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 77,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          96,
+          20,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 78,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.95,
+        "bbox": [
+          97,
+          13,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "wine glass",
+        "confianza": 0.3,
+        "bbox": [
+          395,
+          162,
+          499,
+          294
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 79,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          92,
+          55,
+          638,
+          479
+        ]
+      },
+      {
+        "clase": "wine glass",
+        "confianza": 0.32,
+        "bbox": [
+          388,
+          160,
+          510,
+          315
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 80,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          77,
+          99,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 81,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          65,
+          104,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 82,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          56,
+          104,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 83,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          24,
+          99,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 84,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          26,
+          75,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 85,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          15,
+          95,
+          633,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 86,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          4,
+          96,
+          629,
+          479
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.26,
+        "bbox": [
+          60,
+          1,
+          637,
+          226
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 87,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          5,
+          94,
+          624,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 88,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          3,
+          92,
+          625,
+          480
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.27,
+        "bbox": [
+          90,
+          0,
+          638,
+          228
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 89,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          1,
+          89,
+          627,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 90,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          1,
+          86,
+          637,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 91,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          1,
+          82,
+          636,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 92,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          6,
+          80,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 93,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          12,
+          80,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 94,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          21,
+          80,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.27,
+        "bbox": [
+          74,
+          1,
+          638,
+          229
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 95,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          20,
+          80,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.31,
+        "bbox": [
+          71,
+          1,
+          638,
+          228
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 96,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          23,
+          43,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 97,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          26,
+          84,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 98,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          27,
+          82,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 99,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          24,
+          82,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 100,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          22,
+          76,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 101,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          22,
+          85,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 102,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          26,
+          89,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 103,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          22,
+          102,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 104,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          16,
+          100,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 105,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.89,
+        "bbox": [
+          8,
+          102,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 106,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          2,
+          99,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 107,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.89,
+        "bbox": [
+          14,
+          60,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 108,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.84,
+        "bbox": [
+          10,
+          9,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 109,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.88,
+        "bbox": [
+          13,
+          12,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 110,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.86,
+        "bbox": [
+          13,
+          0,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 111,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.88,
+        "bbox": [
+          10,
+          0,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 112,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.86,
+        "bbox": [
+          2,
+          2,
+          640,
+          478
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 113,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.87,
+        "bbox": [
+          12,
+          0,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 114,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.88,
+        "bbox": [
+          4,
+          1,
+          631,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 115,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.85,
+        "bbox": [
+          17,
+          2,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 116,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.85,
+        "bbox": [
+          15,
+          4,
+          637,
+          479
+        ]
+      },
+      {
+        "clase": "bottle",
+        "confianza": 0.31,
+        "bbox": [
+          374,
+          137,
+          526,
+          313
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 117,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.85,
+        "bbox": [
+          16,
+          2,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "bottle",
+        "confianza": 0.26,
+        "bbox": [
+          378,
+          141,
+          528,
+          311
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 118,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.85,
+        "bbox": [
+          2,
+          3,
+          635,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 119,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.85,
+        "bbox": [
+          3,
+          5,
+          632,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 120,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.81,
+        "bbox": [
+          8,
+          1,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 121,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.82,
+        "bbox": [
+          7,
+          1,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 122,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.85,
+        "bbox": [
+          1,
+          8,
+          635,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 123,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.87,
+        "bbox": [
+          2,
+          5,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 124,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.87,
+        "bbox": [
+          16,
+          2,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 125,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.84,
+        "bbox": [
+          8,
+          0,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "bottle",
+        "confianza": 0.48,
+        "bbox": [
+          374,
+          127,
+          510,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 126,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.81,
+        "bbox": [
+          1,
+          11,
+          638,
+          478
+        ]
+      },
+      {
+        "clase": "bottle",
+        "confianza": 0.62,
+        "bbox": [
+          372,
+          131,
+          513,
+          342
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 127,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.83,
+        "bbox": [
+          1,
+          11,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "bottle",
+        "confianza": 0.6,
+        "bbox": [
+          370,
+          133,
+          513,
+          344
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 128,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.82,
+        "bbox": [
+          0,
+          15,
+          637,
+          479
+        ]
+      },
+      {
+        "clase": "bottle",
+        "confianza": 0.52,
+        "bbox": [
+          368,
+          134,
+          512,
+          343
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 129,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.82,
+        "bbox": [
+          1,
+          8,
+          637,
+          479
+        ]
+      },
+      {
+        "clase": "bottle",
+        "confianza": 0.47,
+        "bbox": [
+          366,
+          161,
+          514,
+          347
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 130,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.82,
+        "bbox": [
+          2,
+          10,
+          638,
+          479
+        ]
+      },
+      {
+        "clase": "cup",
+        "confianza": 0.32,
+        "bbox": [
+          363,
+          165,
+          513,
+          347
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 131,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.84,
+        "bbox": [
+          32,
+          1,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 132,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.8,
+        "bbox": [
+          30,
+          3,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 133,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.82,
+        "bbox": [
+          17,
+          3,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 134,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.83,
+        "bbox": [
+          9,
+          1,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 135,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          57,
+          0,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 136,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          34,
+          0,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 137,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.88,
+        "bbox": [
+          3,
+          96,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 138,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          11,
+          104,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 139,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          30,
+          104,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 140,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          35,
+          97,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 141,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          25,
+          97,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 142,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          27,
+          96,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 143,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          25,
+          97,
+          640,
+          480
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.28,
+        "bbox": [
+          63,
+          1,
+          638,
+          229
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 144,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          20,
+          65,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 145,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          20,
+          94,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 146,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          22,
+          96,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 147,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          16,
+          90,
+          639,
+          480
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.43,
+        "bbox": [
+          37,
+          1,
+          640,
+          224
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 148,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          23,
+          86,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 149,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          21,
+          87,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 150,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          21,
+          89,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 151,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          22,
+          87,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 152,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          20,
+          87,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 153,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          20,
+          94,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 154,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          21,
+          88,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 155,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          22,
+          87,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 156,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          21,
+          20,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 157,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          23,
+          80,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 158,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          23,
+          88,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 159,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          23,
+          88,
+          640,
+          480
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.3,
+        "bbox": [
+          24,
+          1,
+          639,
+          227
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 160,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          26,
+          88,
+          637,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 161,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          26,
+          89,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 162,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          25,
+          91,
+          639,
+          480
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.33,
+        "bbox": [
+          26,
+          1,
+          639,
+          227
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 163,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          26,
+          86,
+          639,
+          480
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.35,
+        "bbox": [
+          34,
+          1,
+          639,
+          229
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 164,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          25,
+          87,
+          639,
+          480
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.26,
+        "bbox": [
+          32,
+          1,
+          638,
+          232
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 165,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          28,
+          87,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.3,
+        "bbox": [
+          33,
+          1,
+          638,
+          227
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 166,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          33,
+          88,
+          639,
+          480
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.27,
+        "bbox": [
+          75,
+          1,
+          638,
+          226
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 167,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          52,
+          86,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 168,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          53,
+          83,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 169,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          56,
+          87,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 170,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          59,
+          92,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 171,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          62,
+          89,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 172,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          62,
+          87,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 173,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          67,
+          97,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 174,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          81,
+          96,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 175,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          89,
+          94,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 176,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          84,
+          94,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 177,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          86,
+          97,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 178,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          91,
+          101,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "person",
+        "confianza": 0.26,
+        "bbox": [
+          510,
+          153,
+          640,
+          420
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 179,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          95,
+          105,
+          638,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.31,
+        "bbox": [
+          410,
+          200,
+          604,
+          313
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 180,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          95,
+          14,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.41,
+        "bbox": [
+          400,
+          197,
+          588,
+          308
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 181,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          96,
+          38,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 182,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          96,
+          67,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.34,
+        "bbox": [
+          380,
+          196,
+          567,
+          299
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 183,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          96,
+          48,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.47,
+        "bbox": [
+          376,
+          197,
+          554,
+          297
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 184,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          96,
+          58,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.48,
+        "bbox": [
+          376,
+          197,
+          553,
+          296
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 185,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          96,
+          44,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.49,
+        "bbox": [
+          372,
+          196,
+          548,
+          295
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 186,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          97,
+          89,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.49,
+        "bbox": [
+          371,
+          195,
+          538,
+          292
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 187,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          96,
+          91,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.57,
+        "bbox": [
+          371,
+          193,
+          534,
+          289
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 188,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          96,
+          27,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.56,
+        "bbox": [
+          372,
+          193,
+          532,
+          288
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 189,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          95,
+          13,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.48,
+        "bbox": [
+          374,
+          191,
+          534,
+          289
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 190,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          94,
+          7,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.46,
+        "bbox": [
+          379,
+          187,
+          539,
+          286
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 191,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          97,
+          75,
+          640,
+          478
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.49,
+        "bbox": [
+          382,
+          185,
+          544,
+          292
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 192,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.89,
+        "bbox": [
+          94,
+          20,
+          638,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.61,
+        "bbox": [
+          385,
+          179,
+          550,
+          298
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 193,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          92,
+          98,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 194,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          93,
+          104,
+          639,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 195,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          95,
+          99,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 196,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          91,
+          68,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "remote",
+        "confianza": 0.38,
+        "bbox": [
+          422,
+          193,
+          555,
+          273
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 197,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.9,
+        "bbox": [
+          92,
+          61,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "remote",
+        "confianza": 0.43,
+        "bbox": [
+          422,
+          193,
+          556,
+          273
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 198,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          91,
+          62,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "remote",
+        "confianza": 0.4,
+        "bbox": [
+          427,
+          175,
+          570,
+          282
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 199,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          90,
+          78,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 200,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          94,
+          99,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "remote",
+        "confianza": 0.39,
+        "bbox": [
+          437,
+          170,
+          601,
+          296
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 201,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          98,
+          106,
+          639,
+          479
+        ]
+      },
+      {
+        "clase": "remote",
+        "confianza": 0.25,
+        "bbox": [
+          438,
+          186,
+          592,
+          311
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 202,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          97,
+          106,
+          639,
+          480
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.56,
+        "bbox": [
+          437,
+          228,
+          594,
+          349
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 203,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          94,
+          106,
+          639,
+          480
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.45,
+        "bbox": [
+          437,
+          239,
+          598,
+          357
+        ]
+      },
+      {
+        "clase": "person",
+        "confianza": 0.36,
+        "bbox": [
+          528,
+          218,
+          640,
+          409
+        ]
+      },
+      {
+        "clase": "cup",
+        "confianza": 0.28,
+        "bbox": [
+          436,
+          238,
+          590,
+          356
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 204,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          92,
+          59,
+          639,
+          480
+        ]
+      },
+      {
+        "clase": "person",
+        "confianza": 0.51,
+        "bbox": [
+          529,
+          223,
+          640,
+          423
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.51,
+        "bbox": [
+          439,
+          246,
+          605,
+          365
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 205,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          96,
+          101,
+          640,
+          480
+        ]
+      },
+      {
+        "clase": "person",
+        "confianza": 0.5,
+        "bbox": [
+          535,
+          225,
+          640,
+          431
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.32,
+        "bbox": [
+          441,
+          252,
+          607,
+          371
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 206,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          94,
+          105,
+          640,
+          480
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.63,
+        "bbox": [
+          445,
+          259,
+          615,
+          375
+        ]
+      },
+      {
+        "clase": "person",
+        "confianza": 0.32,
+        "bbox": [
+          537,
+          229,
+          640,
+          436
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 207,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          93,
+          103,
+          640,
+          480
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.55,
+        "bbox": [
+          449,
+          261,
+          625,
+          377
+        ]
+      },
+      {
+        "clase": "cup",
+        "confianza": 0.36,
+        "bbox": [
+          448,
+          261,
+          625,
+          377
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.31,
+        "bbox": [
+          65,
+          0,
+          639,
+          234
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 208,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          95,
+          105,
+          640,
+          480
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.52,
+        "bbox": [
+          453,
+          257,
+          629,
+          377
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.39,
+        "bbox": [
+          90,
+          1,
+          639,
+          234
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 209,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          95,
+          103,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.41,
+        "bbox": [
+          457,
+          256,
+          630,
+          375
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.33,
+        "bbox": [
+          86,
+          1,
+          639,
+          234
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 210,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          95,
+          104,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.4,
+        "bbox": [
+          457,
+          256,
+          628,
+          375
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.34,
+        "bbox": [
+          89,
+          1,
+          639,
+          234
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 211,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          97,
+          105,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 212,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          93,
+          105,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "person",
+        "confianza": 0.28,
+        "bbox": [
+          558,
+          224,
+          640,
+          406
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.28,
+        "bbox": [
+          86,
+          0,
+          639,
+          230
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 213,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          94,
+          105,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.37,
+        "bbox": [
+          109,
+          0,
+          639,
+          228
+        ]
+      },
+      {
+        "clase": "person",
+        "confianza": 0.36,
+        "bbox": [
+          559,
+          223,
+          640,
+          406
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 214,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          97,
+          106,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "person",
+        "confianza": 0.43,
+        "bbox": [
+          556,
+          223,
+          640,
+          405
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.36,
+        "bbox": [
+          112,
+          0,
+          639,
+          230
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 215,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          94,
+          114,
+          638,
+          479
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.37,
+        "bbox": [
+          110,
+          1,
+          639,
+          229
+        ]
+      },
+      {
+        "clase": "person",
+        "confianza": 0.26,
+        "bbox": [
+          555,
+          222,
+          640,
+          404
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 216,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.95,
+        "bbox": [
+          93,
+          91,
+          640,
+          479
+        ]
+      },
+      {
+        "clase": "cell phone",
+        "confianza": 0.28,
+        "bbox": [
+          462,
+          249,
+          630,
+          365
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 217,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.95,
+        "bbox": [
+          97,
+          105,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 218,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.94,
+        "bbox": [
+          96,
+          102,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 219,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          94,
+          102,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 220,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          94,
+          108,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 221,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          94,
+          100,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 222,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          92,
+          109,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 223,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          92,
+          101,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 224,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          93,
+          105,
+          637,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 225,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          97,
+          106,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 226,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          100,
+          108,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 227,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          97,
+          107,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 228,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          97,
+          85,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 229,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          100,
+          108,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 230,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          97,
+          107,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 231,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          95,
+          105,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 232,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          96,
+          104,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 233,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          97,
+          104,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 234,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          95,
+          104,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 235,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          95,
+          102,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 236,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          96,
+          105,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 237,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          97,
+          105,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 238,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          96,
+          112,
+          638,
+          479
+        ]
+      },
+      {
+        "clase": "tv",
+        "confianza": 0.27,
+        "bbox": [
+          73,
+          1,
+          638,
+          225
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 239,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          97,
+          110,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 240,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          96,
+          103,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 241,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          99,
+          103,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 242,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          99,
+          102,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 243,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          98,
+          100,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 244,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          94,
+          105,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 245,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          96,
+          103,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 246,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          95,
+          101,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 247,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          96,
+          99,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 248,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          95,
+          101,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 249,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          95,
+          93,
+          638,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 250,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          94,
+          90,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 251,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          95,
+          90,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 252,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          97,
+          88,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 253,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          96,
+          89,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 254,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          95,
+          87,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 255,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          92,
+          86,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 256,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          91,
+          84,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 257,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.91,
+        "bbox": [
+          92,
+          82,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 258,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          93,
+          81,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 259,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          91,
+          77,
+          639,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 260,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          92,
+          78,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 261,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          92,
+          81,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 262,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          94,
+          74,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 263,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          93,
+          79,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 264,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          91,
+          83,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 265,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          94,
+          87,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 266,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          95,
+          86,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 267,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          96,
+          85,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 268,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          96,
+          89,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 269,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          97,
+          91,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 270,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          97,
+          89,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 271,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          95,
+          84,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 272,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          96,
+          89,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 273,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          96,
+          90,
+          640,
+          479
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 274,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.92,
+        "bbox": [
+          98,
+          95,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 275,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          96,
+          97,
+          640,
+          480
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 276,
+    "detecciones": [
+      {
+        "clase": "person",
+        "confianza": 0.93,
+        "bbox": [
+          97,
+          97,
+          640,
+          479
+        ]
+      }
+    ]
+  }
+]
